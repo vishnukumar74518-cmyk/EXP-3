@@ -47,7 +47,7 @@ To control the status of the given lamp by using two-way switches.
 
 ### Circuit diagram
 
-*[ Insert the direct connection circuit diagram here ]*
+![image](https://github.com/vishnukumar74518-cmyk/EXP-3/blob/fd760b3f901935a7412647c200b78dbb0d1a1453/WhatsApp%20Image%202026-12-03%20at%205.47.37%20PM%20(1).jpeg)
 
 **Figure 1:** Staircase wiring – direct connection
 
@@ -57,10 +57,10 @@ To control the status of the given lamp by using two-way switches.
 
 | S. No. | Switch S1 position | Switch S2 position | Lamp status (ON / OFF) |
 |:---:|:---:|:---:|:---:|
-| 1 | | | |
-| 2 | | | |
-| 3 | | | |
-| 4 | | | |
+| 1 |OFF |OFF |ON |
+| 2 |ON |ON |ON |
+| 3 |OFF |ON |OFF |
+| 4 |ON |OFF |OFF |
 
 ## B. CROSS CONNECTION
 
@@ -76,10 +76,10 @@ To control the status of the given lamp by using two-way switches.
 
 | S. No. | Switch S1 position | Switch S2 position | Lamp status (ON / OFF) |
 |:---:|:---:|:---:|:---:|
-| 1 | | | |
-| 2 | | | |
-| 3 | | | |
-| 4 | | | |
+| 1 |OFF |OFF |OFF |
+| 2 |ON |ON |OFF |
+| 3 |OFF |ON |ON |
+| 4 |ON |OFF |ON |
 
 ## SIMULATION USING PROTEUS
 
