@@ -1,8 +1,8 @@
 ## EXPERIMENT NO. 3 – STAIRCASE WIRING
 
-| **Name:** | | **Reg. No.:** | |
+| **Name:** | Vishnu Kumar V | **Reg. No.:** | 26017231 |
 |---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
+| **Date:** | 20-11-2026 | **Batch / Section:** | 26ODJ153 |
 
 ---
 
